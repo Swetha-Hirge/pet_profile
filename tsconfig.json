@@ -1,0 +1,22 @@
+{
+    "compilerOptions": {
+            "baseUrl": ".",
+    "paths": {
+      "prisma/*": ["src/prisma/*"]
+    },
+
+        "target": "ES2022",
+        "module": "nodenext",
+        "moduleResolution": "nodenext",
+
+        "rootDir": ".",
+        "outDir": "dist",
+
+        "strict": true,
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "noEmitOnError": true,
+    },
+    "include": ["src/**/*", "prisma/**/*"],
+    "exclude": ["node_modules","dist"]
+}
